@@ -1,0 +1,10 @@
+from dataclasses import dataclass
+from typing import List, Optional
+
+@dataclass
+class User:
+    id: Optional[int]
+    name: str
+
+    def to_dict(self) -> dict:
+        return {"id": self.id, "name": self.name}
